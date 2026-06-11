@@ -1,0 +1,83 @@
+body {
+  align-items: center;
+  text-align: center;
+  background-color: rgb(102, 124, 128);
+  display: flex;
+  justify-content: center;
+  margin-top: 10%;
+  opacity: 0.7;
+}
+div h1 {
+  color: rgb(237, 238, 240);
+}
+box h1 {
+  color: aliceblue;
+}
+
+.box {
+  padding: 20px;
+  /* height: 400px; */
+  width: 350px;
+  background-color: rgb(40, 40, 55);
+  border-radius: 16px;
+  border: 2px solid black;
+}
+.box:hover {
+  box-shadow: 3px 3px 10px rgb(227, 220, 220);
+}
+.btn {
+  cursor: pointer;
+  padding: 10px 10px;
+  border-radius: 20px;
+  margin: 10px;
+  background-color: rgb(72, 71, 74);
+  font-weight: bold;
+  font-size: large;
+}
+.btn:hover {
+  background-color: black;
+  box-shadow: 1px 1px 10px rgb(250, 247, 247);
+}
+.screen {
+  /* border: solid rgb(4, 4, 32) 1px; 
+    color: rgb(220, 189, 148); */
+  background-color: aliceblue;
+  height: 30px;
+  padding: 10px;
+}
+.screen input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 1.5rem;
+  text-align: right;
+  color: rgb(13, 13, 23);
+  box-sizing: border-box;
+}
+h1 {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+.r1,
+.r2,
+.r3,
+.r4,
+.r5 {
+  text-align: center;
+  background-color: rgb(40, 40, 55);
+  color: aliceblue;
+  /* border: solid black 2px; */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+/* .btn */
+/* .r1,
+.r2,
+.r3,
+.r4,
+.r5:hover{
+    background-color: rgb(42, 36, 36);
+} */
